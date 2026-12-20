@@ -5,7 +5,7 @@
   const COURSE = 'FortiGate Firewall Yönetimi ve Güvenliği Atölyesi';
   const ISSUER = 'Cemal Taner';
   const DATES = '19.12.2026 – 20.12.2026';
-  const ISSUED = '20.12.2026';
+  const ISSUED = '21.12.2026';
   const enc = new TextEncoder();
 
   const TYPES = {
